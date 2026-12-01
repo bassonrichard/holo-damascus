@@ -2,9 +2,13 @@
 
 A theme for Claude and [T3 Code](https://t3.codes): a pearl-white page covered in fine Damascus contour lines that carry a slow prismatic sheen. In dark mode the same lines become glowing foil on near-black.
 
-![Holo Damascus in light mode](docs/light.png)
+**T3 Code**
 
-![Holo Damascus in dark mode](docs/dark.png)
+![Holo Damascus in T3 Code, with dark mode on the left and light mode on the right](docs/t3-code.png)
+
+**Claude desktop app**
+
+![Holo Damascus in the Claude desktop app, with dark mode on the left and light mode on the right](docs/claude.png)
 
 ## Install in T3 Code
 
